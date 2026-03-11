@@ -1,0 +1,41 @@
+{
+  "left": [
+    "msnbc.com",
+    "cnn.com",
+    "nytimes.com",
+    "motherjones.com",
+    "huffpost.com",
+    "vice.com",
+    "vox.com",
+    "theguardian.com",
+    "washingtonpost.com"
+  ],
+  "center": [
+    "apnews.com",
+    "reuters.com",
+    "bbc.com",
+    "bbc.co.uk",
+    "npr.org",
+    "wsj.com",
+    "bloomberg.com",
+    "axios.com",
+    "thehill.com",
+    "ft.com"
+  ],
+  "right": [
+    "foxnews.com",
+    "nypost.com",
+    "dailywire.com",
+    "breitbart.com",
+    "nationalreview.com",
+    "washingtonexaminer.com",
+    "theblaze.com",
+    "newsmax.com",
+    "telegraph.co.uk"
+  ],
+  "global": [
+    "aljazeera.com",
+    "liveuamap.com",
+    "scmp.com"
+  ]
+}

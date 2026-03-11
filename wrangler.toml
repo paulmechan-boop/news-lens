@@ -1,0 +1,14 @@
+name = "news"
+pages_build_output_dir = ".vercel/output/static"
+compatibility_date = "2024-03-04"
+compatibility_flags = ["nodejs_compat"]
+
+[[kv_namespaces]]
+binding = "NEWS_CACHE"
+id = "251fef63714d48bf833607ad5223592c"
+# preview_id is used for local development
+preview_id = "251fef63714d48bf833607ad5223592c"
+
+# We'll trigger the refresh route on a cron schedule (e.g., every 30 minutes)
+# [triggers]
+# crons = ["*/30 * * * *"]
